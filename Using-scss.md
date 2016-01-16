@@ -4,7 +4,8 @@
 * [Installation and configuration](#Installation+and+Configuration)
 * [partials](#partials)
 * [including css in other scss files](#including+css+in+other+scss+files)
-* [variables](#variables)[comments](#comments)
+* [variables](#variables)
+* [comments](#comments)
 
 
 
