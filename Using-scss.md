@@ -2,7 +2,7 @@
 
 ##contents
 * [Installation and configuration](#Installation+and+Configuration)
-* [partial](#partials)
+* [partials](#partials)
 * [including css in other scss files](#including+css+in+other+scss+files)
 * [variables](#variables)[comments](#comments)
 
