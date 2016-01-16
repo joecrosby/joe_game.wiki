@@ -1,5 +1,8 @@
 # Using scss
 
+contents
+[Installation and configuration](#partials)
+
 ## Installation and Configuration
 
 1. install ruby using windows installer
