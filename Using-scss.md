@@ -27,3 +27,7 @@ h1{
 color:$colour;
 
 }
+
+## comments
+
+in your .scss files, single line comments can be used "//like this" without the risk of accidentally commenting out actual style rules ( standard css). when scss is compiled to css, this style of comment will not be included in the css file. multi-line comments (i.e /* comment */) will be though.
