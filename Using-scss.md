@@ -1,7 +1,7 @@
 # Using scss
 
-contents
-[Installation and configuration](#partials)
+##contents
+[Installation and configuration](#Installation and Configuration)
 
 ## Installation and Configuration
 
