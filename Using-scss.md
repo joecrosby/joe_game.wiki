@@ -1,9 +1,9 @@
 # Using scss
 
 ##contents
-* [Installation and configuration](#Installation+and+Configuration)
+* [Installation and configuration](#Installation-and-Configuration)
 * [partials](#partials)
-* [including css in other scss files](#including+css+in+other+scss+files)
+* [including css in other scss files](#including-css-in-other-scss-files)
 * [variables](#variables)
 * [comments](#comments)
 
