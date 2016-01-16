@@ -16,7 +16,7 @@ partials are css snippets that can be included in other scss files (see section 
 
 ## include css in other scss files
 
-to do this, write @import "[path to .scss file]". once imported, you will be able to access any variables in partial files or simply just include any other .scss file (a common use case is to have a central .scss file which will only contain import statements to all other .scss files that are not partials). Note that you only have to write the filename of the .scss file. you do not need to include the .scss extension. also, paths to files in other directories is written as normal (e.g. './partials/variables' for a file in a partials folder)
+to do this, write @import "[path to .scss file]". once imported, you will be able to access any variables in partial files or simply just include any other .scss file (a common use case is to have a central .scss file which will only contain import statements to all other .scss files that are not partials). Note that you only have to write the filename of the .scss file. you do not need to include the .scss extension. also, paths to files in other directories are written as normal (e.g. './partials/variables' for a file in a partials folder)
 
 ##variables
 
