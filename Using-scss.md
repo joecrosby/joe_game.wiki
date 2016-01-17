@@ -13,7 +13,7 @@
 2. open up a command prompt and enter "gem install compass sass"
 3. once installed, cd to the source root directory and enter "compass init"
 4. go to your IDE or windows explorer. There should be a new file called "config.rb". if there are any existing .scss files, it may also compile these and add some other files. feel free to delete these
-5. open the config.rb file. add a new line containing "syntax=scss" to specify that you want scss rather than sass syntax. enter your scss and css directories against the corresponding *_dir parameters
+5. open the config.rb file. add a new line containing "syntax=scss" to specify that you want scss rather than sass syntax. enter your scss and css directory paths against the corresponding *_dir parameters
 6. by default, when css is compiled, the compiler will comment your css files with the line numbers from the related scss files. if you want to turn this off, uncomment the line_comments parameter (i.e. remove the leading #)
 7. return to the command prompt and enter "compass watch [path/to/watchedfile]". this will watch for any changes that have been saved and will automatically (re)build the corresponding css file (when an scss file is saved, return to the command prompt and check output. if you want the output to include timestamps, add --time to the above command). you are now set up and ready to write scss. (note: a sass-cache directory will also be created. this can be added to .gitignore)
 
